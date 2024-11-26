@@ -1,16 +1,11 @@
-# Documentação:
-1. [Introdução](Introducao)
-2. [Restrições](Restricoes)
-3. [Riscos](Riscos)
-4. [Requisitos funcionais](Requisitos-funcionais)
-5. [Requisitos não funcionais](Requisitos-nao-funcionais)
+# 1 Introdução
+## 1.1 Propósito
+Este documento define os requisitos específicos para o Sistema da Federação Piauiense de Judô e detalha as especificações das funcionalidades, capacidades, atributos críticos e outras características do sistema proposto.
 
-# Casos de uso:
-1. [Casos de uso](Casos-de-uso)
+## 1.2 Escopo
+O Sistema proposto irá ajudar na parte administrativa da Federação Piauiense de Judô (FPIJ), sendo responsável por manter dados cadastrais de alunos e professores filiados, bem como das entidades e outras organizações que oferecem prática de Judô no estado do Piauí. Será responsável também por gerenciar e emitir a carteira de filiado.
 
-# Diagramas:
-1. [Diagrama de classes](Diagrama-de-classes)
-2. [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
-3. [Diagrama de domínio](Diagrama-de-dominio)
+...
 
-# Testes:
+## 1.3 Stakeholders Principais
+...
