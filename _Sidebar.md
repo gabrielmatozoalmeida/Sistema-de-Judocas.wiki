@@ -1,9 +1,9 @@
 # Documentação:
-1. [Introdução](Introduçao)
-2. [Restrições](Restricoes)
+1. [Introdução](Introdução)
+2. [Restrições](Restrições)
 3. [Riscos](Riscos)
 4. [Requisitos funcionais](Requisitos-funcionais)
-5. [Requisitos não funcionais](Requisitos-nao-funcionais)
+5. [Requisitos não funcionais](Requisitos-não-funcionais)
 
 # Casos de uso:
 1. [Casos de uso](Casos-de-uso)
