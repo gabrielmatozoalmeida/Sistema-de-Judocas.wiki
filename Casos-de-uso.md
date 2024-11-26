@@ -12,6 +12,9 @@
 | **Pós-condições**             | O Sistema emite a carteira de filiado.                                                                                                               |
 | **Requisitos Não-Funcionais** | **E1-1:** Usabilidade<br>**E1-2:** Confiabilidade                                                                                                    |
 
+
+
+
 | **Campo**                    | **Descrição**                                                                                                                                         |
 |-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Nome do Caso de Uso**       | E2 - Buscar Aluno                                                                                                                                     |
@@ -33,4 +36,3 @@
                                  2. Retorna para o passo 2. |
 | **Pós-condições**             | Os dados do aluno buscado ficam disponíveis para consulta ou atualização.                                                                            |
 | **Requisitos Não-Funcionais** | **E1-1:** Performance                                                                                                                               |
-
