@@ -1,4 +1,4 @@
-# Documentação:
+# Documentações do projeto:
 1. [Introdução](Introdução)
 2. [Restrições](Restrições)
 3. [Riscos](Riscos)
