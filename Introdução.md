@@ -1,5 +1,14 @@
 # 1. Introdução
 
+## Integrantes
+
+| Nome                       | RA           |
+|----------------------------|--------------|
+| Arthur de Olim Perestrelo  | 22.121.019-8 |
+| Gabriel Matozo de Almeida  | 22.121.116-2 |
+| João Pedro F.B dos Santos  | 22.121.031-3 |
+| João Victor Passos de Moura| 22.121.117-0 |
+
 ## 1.1 Propósito
 Este documento define os requisitos específicos para o Sistema para a Federação Piauiense de Judô e detalha as especificações das funcionalidades, capacidades, atributos críticos e outras características do sistema proposto.
 
