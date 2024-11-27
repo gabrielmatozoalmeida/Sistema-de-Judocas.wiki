@@ -1,4 +1,4 @@
-# Caso de Uso E2 – Atualizar Aluno
+# Caso de Uso E3 – Atualizar Aluno
 
 ## Tabela de Cenários
 
