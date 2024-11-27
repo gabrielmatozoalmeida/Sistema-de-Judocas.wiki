@@ -1,7 +1,7 @@
 # Documentações do projeto:
 1. [🏠Introdução](Introdução)
 2. [👨‍💻Restrições](Restrições)
-3. [⚠️ Riscos](Riscos)
+3. [⚠️Riscos](Riscos)
 4. [✅Requisitos funcionais](Requisitos-funcionais)
 5. [🔧Requisitos não funcionais](Requisitos-não-funcionais)
 
