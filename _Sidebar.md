@@ -19,4 +19,5 @@
 1. [Caso de Uso E2 - Buscar Aluno](Caso-De-Uso-2)
 1. [Caso de Uso E3 – Atualizar Aluno](Caso-De-Uso-3)
 1. [Caso de Uso E4 - Adicionar Professor](Caso-De-Uso-4)
-1. [Caso de Uso E6 – Atualizar Professor](Caso-De-Uso6)
+1. [Caso de Uso E6 – Atualizar Professor](Caso-De-Uso-6)
+1. [Caso de Uso E9 – Atualizar Professor](Caso-De-Uso-9)
