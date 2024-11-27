@@ -14,7 +14,7 @@
 3. [🗂️Diagrama de domínio](Diagrama-de-dominio)
 4. [👥Diagrama Entidade Relacionamento](Diagrama-Entidade-Relacionamento)
 
-# Testes Feitos:
+# Testes de Casos de Uso:
 1. [Caso de uso E1 - Adicionar Aluno](Caso-De-Uso-1)
 2. [Caso de Uso E2 - Buscar Aluno](Caso-De-Uso-2)
 3. [Caso de Uso E3 – Atualizar Aluno](Caso-De-Uso-3)
@@ -24,3 +24,5 @@
 7. [Caso de Uso E7 - Adicionar Entidade](Caso-De-Uso-7)
 8. [Caso de Uso E8 - Buscar Entidade](Caso-De-Uso-8)
 9. [Caso de Uso E9 – Atualizar Entidade](Caso-De-Uso-9)
+
+#Testes de Caixa-Branca:
