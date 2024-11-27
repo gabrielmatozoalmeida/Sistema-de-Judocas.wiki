@@ -15,3 +15,11 @@
 4. [👥Diagrama Entidade Relacionamento](Diagrama-Entidade-Relacionamento)
 
 # Testes Feitos:
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [📋Diagrama de classes](Diagrama-de-classes)
