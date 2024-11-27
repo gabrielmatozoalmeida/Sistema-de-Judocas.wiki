@@ -1,4 +1,4 @@
-# Caso de Uso E4 - Buscar Aluno
+# Caso de Uso E2 - Buscar Aluno
 
 ## Tabela de Cenários
 
