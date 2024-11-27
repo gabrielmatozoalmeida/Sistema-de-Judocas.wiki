@@ -15,12 +15,8 @@
 4. [👥Diagrama Entidade Relacionamento](Diagrama-Entidade-Relacionamento)
 
 # Testes Feitos:
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
-1. [📋Diagrama de classes](Diagrama-de-classes)
+1. [Caso de uso E1 - Adicionar Aluno](Caso-De-Uso1)
+1. [Caso de Uso E2 – Atualizar Aluno](Caso-De-Uso2)
+1. [Caso de Uso E4 - Buscar Aluno](Caso-De-Uso4)
+1. [Caso de Uso E5 - Adicionar Professor](Caso-De-Uso5)
+1. [Caso de Uso E6 – Atualizar Professor](Caso-De-Uso6)
