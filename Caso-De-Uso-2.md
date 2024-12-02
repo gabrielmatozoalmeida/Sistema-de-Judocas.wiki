@@ -9,7 +9,9 @@
 
 ## Tabela de Decisão
 
-| **Cenário**       | **1**                          | **2**                          |
-|-------------------|---------------------------------|---------------------------------|
-| **Dados Fornecidos** | Válidos                       | Inválidos                      |
-| **Pós-condição**  | Retorna lista de possíveis alunos | Informa que nenhum aluno foi encontrado |
+| **Condição**                     | **Regra 1**              | **Regra 2**                 |
+|----------------------------------|--------------------------|-----------------------------|
+| **Os dados são validos ?**      | Sim                      | Não                         |
+| **O aluno foi cadastrado ?** | Sim                      | Sim                         | 
+| **Ação**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os
+dados fornecidos |
