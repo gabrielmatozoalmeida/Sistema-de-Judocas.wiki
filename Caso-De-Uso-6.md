@@ -25,13 +25,13 @@
 Conforme era esperado, o sistema atualizou as informações do professor após preencher todos os campos obrigatórios.
 
 ## Cenário 2
-![image](https://github.com/user-attachments/assets/58f49837-e66f-446d-9afc-8573d83405df)
-O sistema não informou nenhum resultado, indo contra a espcificação do Caso de Uso.
+
+O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
 
 ## Cenário 3
-![image](https://github.com/user-attachments/assets/58f49837-e66f-446d-9afc-8573d83405df)
-O sistema não informou nenhum resultado, indo contra a espcificação do Caso de Uso.
+
+O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
 
 ## Cenário 4
-![image](https://github.com/user-attachments/assets/58f49837-e66f-446d-9afc-8573d83405df)
-O sistema não informou nenhum resultado, indo contra a espcificação do Caso de Uso.
+
+O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
