@@ -19,3 +19,19 @@
 | **Campos obrigatórios preenchidos?**| N/A                       | Sim                       | Sim                   | Sim                     | Não                           |
 | **Ação a ser executada**                            | Associar ao registro existente | Solicitar correção de dados | Inserir novo registro | Solicitar nova busca    | Solicitar preenchimento obrigatório |
 
+## Teste dos Cenários
+## Cenário 1
+![image](https://github.com/user-attachments/assets/b6da03d0-18d0-4344-8ac1-c20519e6154a)
+Não é possível prosseguir com a etapa "4.6", já que não da para selecionar o professor que está procurando para as demais funcionalidades
+
+## Cenário 2
+![image](https://github.com/user-attachments/assets/f235f92f-b335-4d83-9cac-0483e7822189)
+Neste teste, foi colocado dados nao existentes no banco, e o sistema nao informou nada, indo contra a especificação do caso de uso
+
+## Cenário 3
+![image](https://github.com/user-attachments/assets/667f615f-da43-430e-9a0b-b38fbf486f5d)
+Neste teste, foram colocados letras no lugar de numeros no RG e CPF, após isso, foi clicado em "Cadastrar" e o professor foi cadastrado, indicando um erro em relação a documentação do Caso de Uso.
+
+## Cenário 4
+![image](https://github.com/user-attachments/assets/aac68e74-a4a6-4b4e-8e60-064111ae61b5)
+Neste teste, todos os campos obrigatórios não foram preenchidos, e o professor foi cadastrado. Indicando um erro em relação a documentação do Caso de Uso.
