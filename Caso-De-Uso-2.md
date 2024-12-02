@@ -20,3 +20,7 @@
 ## Cenário 1
 ![image](https://github.com/user-attachments/assets/0591bfe2-d813-400d-a60f-6c4f985a3eb1)
 Após a busca ser efetuada, com os dados corretos, o aluno foi encontrado
+
+## Cenário 2
+![image](https://github.com/user-attachments/assets/927ace9b-c2d0-47a6-b5eb-870dc2193268)
+Agora foi colocado dados nao existentes no banco de dados, indo contra a especificação dos casos de uso
