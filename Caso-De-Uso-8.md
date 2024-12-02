@@ -13,4 +13,4 @@
 |---------------------------|----------------------------|---------------------------------------|
 | **Dados da Entidade são válidos ?**     | Sim                  | Sim                      |
 | **Entidade foi cadastrada ?**          | Sim                           | Não
-| **Ação a ser execultada**          | Retorna lista de possíveis entidades | Informa que nenhuma entidade foi encontrada |
+| **Ação a ser executada**          | Retorna lista de possíveis entidades | Informa que nenhuma entidade foi encontrada |
