@@ -21,7 +21,7 @@
 
 ## Teste de Cenário
 ## Cenário 1
-![image](https://github.com/user-attachments/assets/f29cdebb-7e69-41d8-8d0d-9ef064b73395)
+![image](https://github.com/user-attachments/assets/fca2b304-8cf9-4214-9b0c-3705043cb2af)
 Conforme era esperado, o sistema atualizou as informações do professor após preencher todos os campos obrigatórios.
 
 ## Cenário 2
