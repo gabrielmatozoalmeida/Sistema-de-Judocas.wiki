@@ -9,10 +9,13 @@
 | **Cenário 3** | Fluxo principal   | 7.a - Dados inválidos foram fornecidos                    |
 | **Cenário 4** | Fluxo principal   | 7.b - Dados obrigatórios não foram fornecidos             |
 
-## Tabela de Decisão
+##Tabela de Cenário
 
-| **Cenário**                 | **1**                      | **2**                                | **3**                           | **4**                            |
-|-----------------------------|----------------------------|---------------------------------------|---------------------------------|----------------------------------|
-| **Professor já filiado**    | Sim                        | Não                                  | Sim                             | Sim                              |
-| **Dados do Professor**      | Válidos                    | Não Informado                        | Inválidos                       | Incompletos                      |
-| **Pós-condição**            | Cadastro concluído         | Sistema informa que não encontrou professor | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
+| **Condição**                        | **Regra 1**               | **Regra 2**               | **Regra 3**           | **Regra 4**             | **Regra 5**                   |
+|-------------------------------------|---------------------------|---------------------------|-----------------------|-------------------------|-------------------------------|
+| **Professor já registrado como Aluno?** | Sim                       | Não                       | Não                   | Não                     | Não                           |
+| **Busca retornou resultados?**      | Sim                       | N/A                       | N/A                   | Não                     | N/A                           |
+| **Dados do Professor válidos?**     | N/A                       | Não                       | Sim                   | Sim                     | Sim                           |
+| **Campos obrigatórios preenchidos?**| N/A                       | Sim                       | Sim                   | Sim                     | Não                           |
+| **Ação**                            | Associar ao registro existente | Solicitar correção de dados | Inserir novo registro | Solicitar nova busca    | Solicitar preenchimento obrigatório |
+
