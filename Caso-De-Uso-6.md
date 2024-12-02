@@ -25,13 +25,13 @@
 Conforme era esperado, o sistema atualizou as informações do professor após preencher todos os campos obrigatórios.
 
 ## Cenário 2
-
-O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
+![image](https://github.com/user-attachments/assets/7da9f2af-9fbb-4d76-b9bf-4b02e0528b09)
+Conforme esperado, o sistema foi capaz de encontrar o professor buscado e exibir ele apenas com o nome.
 
 ## Cenário 3
-
-O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
+![image](https://github.com/user-attachments/assets/dabe3a05-ad73-419f-82d4-3426d1d77115)
+Ao inserir letras no campo de CPF ao tentar atualizar um Professor e pressionar o botão "Atualizar", o sistema informou que a atualização foi realizada com sucesso, evidenciando uma inconsistência em relação à documentação do Caso de Uso.
 
 ## Cenário 4
-
-O sistema não informou nenhum resultado, indo contra a especificação do Caso de Uso.
+![image](https://github.com/user-attachments/assets/a9895145-9385-4ec1-a504-6c1ed0810be4)
+Durante o teste, os campos obrigatórios da tela de atualização de um Professor foram deixados em branco. Ao pressionar o botão "Atualizar", o sistema informou que a atualização foi realizada com sucesso, indicando uma inconsistência em relação à documentação do Caso de Uso.
