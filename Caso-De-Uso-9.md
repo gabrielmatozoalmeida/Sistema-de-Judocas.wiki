@@ -16,4 +16,4 @@
 | **Secretário é informado do número de registro da Entidade ?**    | Sim                  | Não                         | Sim                       | Sim                         |
 | **Os dados são válidos ?**     | Sim                  | N/A                       | Não                       | Sim                      |
 | **Os campos obrigatórios foram preenchidos ?**             | Sim                               | N/A                           | N/A                    |Não              |
-| **Ação**          | Atualiza os dados da entidade | Lista de entidades de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
+| **Ação a ser execultada**          | Atualiza os dados da entidade | Lista de entidades de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
