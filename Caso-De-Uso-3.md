@@ -11,8 +11,9 @@
 
 ## Tabela de Decisão
 
-| **Cenário**                | **1**                   | **2**                              | **3**                           | **4**                            |
-|----------------------------|-------------------------|-------------------------------------|---------------------------------|----------------------------------|
-| **Nº de Registro do Aluno** | Indicado               | Não Indicado                       | Indicado                        | Indicado                         |
-| **Dados do Aluno**          | Válidos                | Válido                             | Inválidos                       | Incompleto                       |
-| **Pós-condição**            | Atualiza os dados do aluno | Lista de alunos de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
+| **Condição**                     | **Regra 1**              | **Regra 2**                 | **Regra 3**                       |
+|----------------------------------|--------------------------|-----------------------------|------------------------------------|
+| **Secretário sabe o número de registro do Aluno?**      | Sim                      | Não                         | Sim                                |
+| **Os dados fornecidos são validos ?** | Sim                      | Sim                         | Não                                |
+| **Os campos obrigatorios estão preenchidos ?** |Sim                      |N/A                      |N/A                      |Não                   |
+| **Ação**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar que os campos sejam preenchidos |
