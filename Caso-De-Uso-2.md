@@ -13,5 +13,4 @@
 |----------------------------------|--------------------------|-----------------------------|
 | **Os dados são validos ?**      | Sim                      | Não                         |
 | **O aluno foi cadastrado ?** | Sim                      | Sim                         | 
-| **Ação**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os
-dados fornecidos |
+| **Ação**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos |
