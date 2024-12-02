@@ -9,7 +9,8 @@
 
 ## Tabela de Decisão
 
-| **Cenário**               | **1**                      | **2**                                |
+| **Condição**               | **Regra 1**                      | ** Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
-| **Dados da Entidade**     | Válidos                   | Não encontrados                      |
+| **Dados da Entidade são validos ?**     | Sim                  | Sim                      |
+| **Entidade foi cadastrada ?**          | Sim                           | Não
 | **Pós-condição**          | Retorna lista de possíveis entidades | Informa que nenhuma entidade foi encontrada |
