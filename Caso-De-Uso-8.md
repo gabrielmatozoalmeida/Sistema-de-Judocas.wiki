@@ -9,7 +9,7 @@
 
 ## Tabela de Decisão
 
-| **Condição**               | **Regra 1**                      | ** Regra 2**                                |
+| **Condição**               | **Regra 1**                      | **Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
 | **Dados da Entidade são validos ?**     | Sim                  | Sim                      |
 | **Entidade foi cadastrada ?**          | Sim                           | Não
