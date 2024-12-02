@@ -9,7 +9,7 @@
 
 ## Tabela de Decisão
 
-| **Cenário**               | **Regra 1**                      | **Regra 2**                                |
+| **Condição**               | **Regra 1**                      | **Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
 | **Dados Fornecidos validos ?**    | Sim                   | Sim                      |
 | **Professor foi cadastrado? **    | Sim                   | Não
