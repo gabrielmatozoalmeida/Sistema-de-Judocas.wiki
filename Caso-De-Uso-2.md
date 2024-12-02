@@ -11,6 +11,6 @@
 
 | **Condição**                     | **Regra 1**              | **Regra 2**                 |
 |----------------------------------|--------------------------|-----------------------------|
-| **Os dados são validos ?**      | Sim                      | Não                         |
+| **Os dados são válidos ?**      | Sim                      | Não                         |
 | **O aluno foi cadastrado ?** | Sim                      | Sim                         | 
-| **Ação**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos |
+| **Ação a ser executada**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos |
