@@ -13,4 +13,4 @@
 |---------------------------|----------------------------|---------------------------------------|
 | **Dados Fornecidos válidos ?**    | Sim                   | Sim                      |
 | **Professor foi cadastrado ?**    | Sim                   | Não
-| **Ação a ser executada*          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
+| **Ação a ser executada**          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
