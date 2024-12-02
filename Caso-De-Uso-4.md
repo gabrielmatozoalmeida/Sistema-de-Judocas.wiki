@@ -17,5 +17,5 @@
 | **Busca retornou resultados?**      | Sim                       | N/A                       | N/A                   | Não                     | N/A                           |
 | **Dados do Professor válidos?**     | N/A                       | Não                       | Sim                   | Sim                     | Sim                           |
 | **Campos obrigatórios preenchidos?**| N/A                       | Sim                       | Sim                   | Sim                     | Não                           |
-| **Ação**                            | Associar ao registro existente | Solicitar correção de dados | Inserir novo registro | Solicitar nova busca    | Solicitar preenchimento obrigatório |
+| **Ação a ser executada**                            | Associar ao registro existente | Solicitar correção de dados | Inserir novo registro | Solicitar nova busca    | Solicitar preenchimento obrigatório |
 
