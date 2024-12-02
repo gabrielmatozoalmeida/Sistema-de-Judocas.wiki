@@ -11,6 +11,6 @@
 
 | **Condição**               | **Regra 1**                      | **Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
-| **Dados da Entidade são validos ?**     | Sim                  | Sim                      |
+| **Dados da Entidade são válidos ?**     | Sim                  | Sim                      |
 | **Entidade foi cadastrada ?**          | Sim                           | Não
-| **Pós-condição**          | Retorna lista de possíveis entidades | Informa que nenhuma entidade foi encontrada |
+| **Ação a ser execultada**          | Retorna lista de possíveis entidades | Informa que nenhuma entidade foi encontrada |
