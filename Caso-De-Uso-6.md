@@ -11,8 +11,9 @@
 
 ## Tabela de Decisão
 
-| **Cenário**                     | **1**                      | **2**                                | **3**                           | **4**                            |
+| **Condição**                     | **Regra 1**                      | **Regra 2**                                | **Regra 3**                           | **Regra 4**                            |
 |---------------------------------|----------------------------|---------------------------------------|---------------------------------|----------------------------------|
-| **Nº de Registro do Professor** | Indicado                  | Não indicado                         | Indicado                        | Indicado                         |
-| **Dados do Professor**          | Válidos                   | Válido                               | Inválidos                       | Incompletos                      |
+| **Secretario sabe o Nº de Registro do Professor ?** | Indicado                  | Não indicado                         | Indicado                        | Indicado                         |
+| **Dados do Professor são validos ?**          | Válidos                   | Válido                               | Inválidos                       | Incompletos                      |
+|**Campos obrigatorios preenchidos ?**          |Sim                        | N/A                                  | N/A                             | Não                              |
 | **Pós-condição**                | Atualiza os dados do professor | Lista de professores de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
