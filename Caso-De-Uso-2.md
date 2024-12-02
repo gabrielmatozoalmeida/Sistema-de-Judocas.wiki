@@ -18,3 +18,5 @@
 
 ## Teste dos Cenários
 ## Cenário 1
+![image](https://github.com/user-attachments/assets/0591bfe2-d813-400d-a60f-6c4f985a3eb1)
+Após a busca ser efetuada, com os dados corretos, o aluno foi encontrado
