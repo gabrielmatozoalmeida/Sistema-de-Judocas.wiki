@@ -11,6 +11,6 @@
 
 | **Condição**               | **Regra 1**                      | **Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
-| **Dados Fornecidos validos ?**    | Sim                   | Sim                      |
+| **Dados Fornecidos válidos ?**    | Sim                   | Sim                      |
 | **Professor foi cadastrado ?**    | Sim                   | Não
-| **Pós-condição**          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
+| **Ação a ser executada*          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
