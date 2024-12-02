@@ -12,6 +12,6 @@
 
 | **Condição**               | **Regra 1**                      | **Regra 2**                                | **Regra 3**                            |
 |---------------------------|----------------------------|---------------------------------------|----------------------------------|
-| **São validos os dados da Entidade ?**     | Sim                   | Não                            | Sim                     |
-| **Os campos obrigatorios foram preenchidos ?**      | Sim                            | Sim                     | Não
-| **Pós-condição**          | Conclui o cadastro da entidade | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
+| **São válidos os dados da Entidade ?**     | Sim                   | Não                            | Sim                     |
+| **Os campos obrigatórios foram preenchidos ?**      | Sim                            | Sim                     | Não
+| **Ação a ser execultada**          | Conclui o cadastro da entidade | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
