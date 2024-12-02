@@ -11,7 +11,7 @@
 
 ## Tabela de Decisão
 
-| **Condição**                     | **Regra 1**              | **Regra 2**                 | **Regra 3**                       |
+| **Condição**                     | **Regra 1**              | **Regra 2**                 | **Regra 3**                       |**Regra 4**    |
 |----------------------------------|--------------------------|-----------------------------|------------------------------------|
 | **Secretário sabe o número de registro do Aluno?**      | Sim                      | Não                         | Sim                                |
 | **Os dados fornecidos são validos ?** | Sim                      | Sim                         | Não                                |
