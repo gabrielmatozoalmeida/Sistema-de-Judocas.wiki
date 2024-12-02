@@ -9,7 +9,7 @@
 | **Cenário 3** | Fluxo principal   | 7.a - Dados inválidos foram fornecidos                    |
 | **Cenário 4** | Fluxo principal   | 7.b - Dados obrigatórios não foram fornecidos             |
 
-##Tabela de Cenário
+## Tabela de Decisão
 
 | **Condição**                        | **Regra 1**               | **Regra 2**               | **Regra 3**           | **Regra 4**             | **Regra 5**                   |
 |-------------------------------------|---------------------------|---------------------------|-----------------------|-------------------------|-------------------------------|
