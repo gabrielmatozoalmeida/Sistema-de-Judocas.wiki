@@ -14,3 +14,7 @@
 | **Os dados são válidos ?**      | Sim                      | Não                         |
 | **O aluno foi cadastrado ?** | Sim                      | Sim                         | 
 | **Ação a ser executada**                         | Retorna lista de alunos     | O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos |
+
+
+## Teste dos Cenários
+## Cenário 1
