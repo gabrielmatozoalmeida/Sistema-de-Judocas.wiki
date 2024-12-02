@@ -29,4 +29,8 @@ Conforme esperado, o sistema foi capaz de encontrar o aluno e exibir ele apenas 
 
 ## Cenário 3
 ![image](https://github.com/user-attachments/assets/3f1267e6-11cc-4a35-93e0-c1d887d37091)
-Neste caso, foi coloca letra ao invés de numeros no campo do CPF, e o sistema deixou a atualização ocorrer
+Neste caso, foi coloca letra ao invés de numeros no campo do CPF, e o sistema deixou a atualização ocorrer, indicando um erro em relação a documentação do Caso de Uso.
+
+## Cenário 4
+![image](https://github.com/user-attachments/assets/8247e1f8-545d-42cd-aa9d-f4c9a0142cda)
+Neste teste, dados obrigatório dos campos de preenchimento da tela de atualizar um aluno foram deixados em branco, e após clicar no "Atualizar", o sistema atualiza normalmente indicando um erro em relação a documentação do Caso de Uso.
