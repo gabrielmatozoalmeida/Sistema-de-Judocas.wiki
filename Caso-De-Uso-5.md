@@ -14,3 +14,13 @@
 | **Dados Fornecidos válidos ?**    | Sim                   | Sim                      |
 | **Professor foi cadastrado ?**    | Sim                   | Não
 | **Ação a ser executada**          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
+
+
+## Teste de Cenário
+## Cenário 1
+![image](https://github.com/user-attachments/assets/bd349ef7-6bf5-4b55-b75d-3353574fe2a2)
+Conforme era esperado, o professor foi encontrado
+
+## Cenário 2
+![image](https://github.com/user-attachments/assets/58f49837-e66f-446d-9afc-8573d83405df)
+O sistema não informou nenhum resultado, indo contra a espcificação do Caso de Uso.
