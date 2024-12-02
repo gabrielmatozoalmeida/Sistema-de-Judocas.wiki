@@ -15,3 +15,9 @@
 | **Os dados do aluno são válidos ?**      | Sim                      | Não                         | Sim                                |
 | **Os campos obrigatórios foram preenchidos ?** | Sim                      | Sim                         | Não                                |
 | **Ação a ser executada**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar que os campos sejam preenchidos |
+
+
+## Teste do cenário
+## Cenário 1
+![image](https://github.com/user-attachments/assets/f0afd223-dd04-4687-a441-0e438d0b4e15)
+Após ser inserido corretamente os dados, o sistema efetuou o cadastro
