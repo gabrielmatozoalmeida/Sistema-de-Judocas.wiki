@@ -11,7 +11,7 @@
 
 ## Tabela de Decisão
 
-| **Cenário**               | **Regra 1**                      | **Regra 2**                                | **Regra 3**                           | **Regra 4**                            |
+| **Condição**               | **Regra 1**                      | **Regra 2**                                | **Regra 3**                           | **Regra 4**                            |
 |---------------------------|----------------------------|---------------------------------------|---------------------------------|----------------------------------|
 | **Secretario é informado do número de registro da Entidade ?**    | Sim                  | Não                         | Sim                       | Sim                         |
 | **Os dados são validos ?**     | Sim                  | N/A                       | Não                       | Sim                      |
