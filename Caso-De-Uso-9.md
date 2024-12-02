@@ -14,6 +14,6 @@
 | **Cenário**               | **1**                      | **2**                                | **3**                           | **4**                            |
 |---------------------------|----------------------------|---------------------------------------|---------------------------------|----------------------------------|
 | **Secretario é informado do número de registro da Entidade ?**    | Sim                  | Não                         | Sim                       | Sim                         |
-| **Os dados são validos ?**     | Sim                  | N/A                       | Não                       | N/A                      |
+| **Os dados são validos ?**     | Sim                  | N/A                       | Não                       | Sim                      |
 | **Os campos obrigatorios foram preenchidos ?**             | Sim                               | N/A                           | N/A                    |Não              |
 | **Pós-condição**          | Atualiza os dados da entidade | Lista de entidades de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
