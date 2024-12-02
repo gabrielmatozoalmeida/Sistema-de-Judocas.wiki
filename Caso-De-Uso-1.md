@@ -14,4 +14,4 @@
 |----------------------------------|--------------------------|-----------------------------|------------------------------------|
 | **Os dados do aluno são validos ?**      | Sim                      | Não                         | Sim                                |
 | **Os campos obrigatorios foram preenchidos ?** | Sim                      | Sim                         | Não                                |
-| **Ação**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar preenchimento obrigatório |
+| **Ação**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar que os campos sejam preenchidos |
