@@ -10,7 +10,8 @@
 
 ## Tabela de Decisão
 
-| **Cenário**          | **1**                                     | **2**                                                               | **3**                                                                |
-|-----------------------|-------------------------------------------|---------------------------------------------------------------------|----------------------------------------------------------------------|
-| **Dados do Aluno**    | Válidos                                  | Inválidos                                                          | Incompletos                                                         |
-| **Pós-condição**      | O sistema emite a carteira de filiado    | O Sistema informa que dados inválidos foram fornecidos e solicita correção. | O Sistema informa que dados obrigatórios não foram fornecidos e solicita inserção. |
+| **Condição**                     | **Regra 1**              | **Regra 2**                 | **Regra 3**                       |
+|----------------------------------|--------------------------|-----------------------------|------------------------------------|
+| **Dados do aluno válidos?**      | Sim                      | Não                         | Sim                                |
+| **Campos obrigatórios preenchidos?** | Sim                      | Sim                         | Não                                |
+| **Ação**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar preenchimento obrigatório |
