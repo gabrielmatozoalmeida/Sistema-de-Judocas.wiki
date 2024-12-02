@@ -12,6 +12,6 @@
 
 | **Condição**                     | **Regra 1**              | **Regra 2**                 | **Regra 3**                       |
 |----------------------------------|--------------------------|-----------------------------|------------------------------------|
-| **Dados do aluno válidos?**      | Sim                      | Não                         | Sim                                |
-| **Campos obrigatórios preenchidos?** | Sim                      | Sim                         | Não                                |
+| **Os dados do aluno são validos ?**      | Sim                      | Não                         | Sim                                |
+| **Os campos obrigatorios foram preenchidos ?** | Sim                      | Sim                         | Não                                |
 | **Ação**                         | Cadastro com sucesso     | Solicitar correção de dados | Solicitar preenchimento obrigatório |
