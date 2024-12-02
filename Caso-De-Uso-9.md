@@ -13,6 +13,7 @@
 
 | **Cenário**               | **1**                      | **2**                                | **3**                           | **4**                            |
 |---------------------------|----------------------------|---------------------------------------|---------------------------------|----------------------------------|
-| **Número de Registro**    | Indicado                  | Não indicado                         | Indicado                        | Indicado                         |
-| **Dados da Entidade**     | Válidos                   | Não informados                       | Inválidos                       | Incompletos                      |
+| **Secretario é informado do número de registro da Entidade ?**    | Indicado                  | Não indicado                         | Indicado                        | Indicado                         |
+| **Os dados são validos ?**     | Válidos                   | Não informados                       | Inválidos                       | Incompletos                      |
+| **Os campos obrigatorios foram preenchidos ?**             | Sim                               | N/A                           | N/A                    |Não              |
 | **Pós-condição**          | Atualiza os dados da entidade | Lista de entidades de acordo com a busca | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
