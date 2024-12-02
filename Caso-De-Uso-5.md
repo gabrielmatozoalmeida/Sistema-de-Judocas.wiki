@@ -9,7 +9,8 @@
 
 ## Tabela de Decisão
 
-| **Cenário**               | **1**                      | **2**                                |
+| **Cenário**               | **Regra 1**                      | **Regra 2**                                |
 |---------------------------|----------------------------|---------------------------------------|
-| **Dados do Professor**    | Válidos                   | Não encontrados                      |
+| **Dados Fornecidos validos ?**    | Sim                   | Sim                      |
+| **Professor foi cadastrado? **    | Sim                   | Não
 | **Pós-condição**          | Retorna lista de possíveis professores | Informa que nenhum professor foi encontrado |
