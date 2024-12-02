@@ -14,4 +14,4 @@
 |---------------------------|----------------------------|---------------------------------------|----------------------------------|
 | **São válidos os dados da Entidade ?**     | Sim                   | Não                            | Sim                     |
 | **Os campos obrigatórios foram preenchidos ?**      | Sim                            | Sim                     | Não
-| **Ação a ser execultada**          | Conclui o cadastro da entidade | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
+| **Ação a ser executada**          | Conclui o cadastro da entidade | Solicita correção dos dados inválidos | Solicita inserção dos dados obrigatórios |
