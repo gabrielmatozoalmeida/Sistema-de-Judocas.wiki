@@ -95,9 +95,10 @@ public class AlunoForm {
         alunoPanel.getProfessor().setSelectedItem(professor);
     }
 }
+```
 
 
-<br>
+
 
 ## erro encontrado
 Classe/Ação: Método responsável por cadastrar um aluno no sistema, garantindo que todos os campos obrigatórios estejam preenchidos antes da persistência.
