@@ -31,3 +31,4 @@
 3. [nullpointerexception](Caixa-branca-3)
 4. [telas inacessiveis](Caixa-branca-4)
 5. [dbpopulator não chamado](Caixa-branca-5)
+6. [validação de dados](Caixa-branca-6)
