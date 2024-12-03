@@ -26,3 +26,4 @@
 9. [Caso de Uso E9 – Atualizar Entidade](Caso-De-Uso-9)
 
 # Testes de Caixa-Branca:
+1. [Erro no Cadastro](Caixa-branca-1)
