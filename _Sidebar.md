@@ -29,6 +29,5 @@
 1. [Erro no Cadastro](Caixa-branca-1)
 2. [Atualização de faixa](Caixa-branca-2)
 3. [nullpointerexception](Caixa-branca-3)
-4. [telas inacessiveis](Caixa-branca-4)
-5. [dbpopulator não chamado](Caixa-branca-5)
-6. [validação de dados](Caixa-branca-6)
+4. [dbpopulator não chamado](Caixa-branca-4)
+5. [validação de dados](Caixa-branca-5)
