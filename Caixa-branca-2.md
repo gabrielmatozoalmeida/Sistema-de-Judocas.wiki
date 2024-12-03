@@ -110,7 +110,7 @@ public class Faixa {
         }
     }
 }
-'''
+```
 ## Erro encontrado
 Classe/Ação: Método responsável por atualizar a faixa do aluno no banco de dados.
 Localização: Linha exata depende da implementação, mas ocorre durante a lógica de persistência no banco ou no carregamento da interface após a atualização.
