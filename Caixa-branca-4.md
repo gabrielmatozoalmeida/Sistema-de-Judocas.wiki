@@ -113,3 +113,6 @@ public class Main {
 }
 ```
 ## Erro encontrado
+Classe/Ação: Método dbPopulator.
+Localização: Linhas 30 a 58.
+Causa provável: Dados como CPF e CEP estão sendo inseridos diretamente sem validação. Isso pode causar erros ou inconsistências no banco de dados, especialmente se houver regras de formato ou valores obrigatórios.
