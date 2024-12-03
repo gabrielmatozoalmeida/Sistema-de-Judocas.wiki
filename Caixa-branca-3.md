@@ -136,3 +136,10 @@ public class AlunoBuscarView implements ViewComponent {
     }
 }
 ```
+## Erro encontrado
+Resumo do problema:
+Classe do problema: AlunoBuscarView.
+Método com erro: setAlunoList.
+Causa provável:
+A lista de alunos ou outro objeto necessário não foi inicializado antes de ser usado.
+Pode haver dependências que não estão sendo corretamente passadas ou criadas.
