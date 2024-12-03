@@ -31,4 +31,3 @@
 3. [nullpointerexception](Caixa-branca-3)
 4. [dbpopulator não chamado](Caixa-branca-4)
 5. [validação de dados](Caixa-branca-5)
-6. [Métricas de Cobertura de Código](Caixa-branca-6)
