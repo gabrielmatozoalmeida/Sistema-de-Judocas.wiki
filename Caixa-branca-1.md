@@ -1,4 +1,4 @@
-# Código: `AlunoForm`
+# Código: classe `AlunoForm`
 
 ```java
 package org.fpij.jitakyoei.view.forms;
