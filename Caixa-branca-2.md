@@ -110,3 +110,11 @@ public class Faixa {
         }
     }
 }
+'''
+## Erro encontrado
+Classe/Ação: Método responsável por atualizar a faixa do aluno no banco de dados.
+Localização: Linha exata depende da implementação, mas ocorre durante a lógica de persistência no banco ou no carregamento da interface após a atualização.
+Causa provável:
+O método de atualização pode não estar salvando corretamente a faixa no banco de dados (UPDATE incompleto ou ausente).
+Falta de confirmação da transação (commit).
+Após a atualização, a interface não recarrega os dados atualizados do banco de dados, exibindo informações antigas.
