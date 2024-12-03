@@ -211,3 +211,20 @@ public class FiliadoForm {
     }
 }
 ```
+## Erro encontrado
+(Linhas 24–35):
+
+filiadoProf.setNome("Neto"); // Linha 24
+filiadoProf.setCpf("036.464.453-27"); // Linha 25
+filiadoProf.setDataNascimento(new Date()); // Linha 29
+filiadoProf.setDataCadastro(new Date()); // Linha 30
+filiadoProf.setId(3332L); // Linha 31
+filiadoProf.setEndereco(endereco); // Linha 32
+
+Não há validação explícita para:
+
+CPF (formato e validade).
+Nome (restrições de comprimento ou caracteres permitidos).
+Endereço (se todos os campos obrigatórios estão preenchidos).
+IDs duplicados.
+Correção sugerida: Implemente validações no setter ou no método dbPopulator.
