@@ -100,7 +100,7 @@ public class AlunoForm {
 
 
 
-## erro encontrado
+## Erro encontrado
 Classe/Ação: Método responsável por cadastrar um aluno no sistema, garantindo que todos os campos obrigatórios estejam preenchidos antes da persistência.
 Causa provável
 Falta de validação nos campos obrigatórios: O sistema não verifica se os campos essenciais, como Nome e Registro de Federação, estão preenchidos antes de salvar os dados.
